@@ -5,7 +5,6 @@
   <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/004-typescript.webp" width="130" alt="TypeScript" title="TypeScript">
   <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/007-backend.webp" width="130" alt="Backend" title="Backend">
   <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/006-gestor-projetos.webp" width="130" alt="Gestor de Projetos" title="Gestor de Projetos">
-  <p><a href="https://github.com/tarcisoferreiradev/tarx-badges">Conhecer o Tarx Badges</a></p>
 </div>
 
 <div align="center">
