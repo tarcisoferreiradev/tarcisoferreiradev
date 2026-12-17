@@ -101,9 +101,6 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 </tr>
 </table>
 
-### Tarx Badges
-Sistema próprio de troféus 3D colecionáveis para perfis do GitHub, com catálogo, regras de exclusividade e GitHub Action. [Ver repositório](https://github.com/tarcisoferreiradev/tarx-badges)
-
 ---
 
 ## Como eu trabalho
