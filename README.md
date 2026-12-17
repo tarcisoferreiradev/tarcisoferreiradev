@@ -1,6 +1,15 @@
 <div align="center"> 
   <p>
-      🚀 <b>Ecossistema Principal:</b> <a href="https://github.com/tarcisoferreiradev/Alimentando-fases.git">Alimentando Fases</a> (KMP/Wasm)<br/>
+      <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/001-coruja-react.webp" alt="Coruja React" title="Coruja React" width="130" />
+    <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/002-tf.webp" alt="TF" title="TF" width="130" />
+    <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/003-campeao-cientifico.webp" alt="Campeão Científico" title="Campeão Científico" width="130" />
+    <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/004-typescript.webp" alt="TypeScript" title="TypeScript" width="130" />
+    <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/007-backend.webp" alt="Backend" title="Backend" width="130" />
+    <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/006-gestor-projetos.webp" alt="Gestor de Projetos" title="Gestor de Projetos" width="130" />
+    <br />
+    <sub><a href="https://github.com/tarcisoferreiradev/tarx-badges">Conhecer o Tarx Badges</a></sub>
+    <br /><br />
+    🚀 <b>Ecossistema Principal:</b> <a href="https://github.com/tarcisoferreiradev/Alimentando-fases.git">Alimentando Fases</a> (KMP/Wasm)<br/>
       🎓 <b>Acadêmico:</b> Análise e Desenvolvimento de Sistemas<br/>
       ⚡ <b>Especialidade:</b> Clean Architecture, Mobile-First & WebGL Experience<br/>
   </p>
@@ -38,17 +47,6 @@
 
 <br/>
 
-<div align="center">
-  <h2>Tarx Badges · Coleção Exclusiva</h2>
-  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/001-coruja-react.webp" alt="Coruja React" title="Coruja React" width="130" />
-  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/002-tf.webp" alt="TF" title="TF" width="130" />
-  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/003-campeao-cientifico.webp" alt="Campeão Científico" title="Campeão Científico" width="130" />
-  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/004-typescript.webp" alt="TypeScript" title="TypeScript" width="130" />
-  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/007-backend.webp" alt="Backend" title="Backend" width="130" />
-  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/006-gestor-projetos.webp" alt="Gestor de Projetos" title="Gestor de Projetos" width="130" />
-  <br />
-  <a href="https://github.com/tarcisoferreiradev/tarx-badges">Conhecer o Tarx Badges</a>
-</div>
 
 <h2 align="center">🚀 Principais Projetos</h2>
 
