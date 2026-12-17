@@ -73,7 +73,7 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 <table>
 <tr>
 <td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/petgo.webp" width="420" alt="PetGo"></td>
-<td>Ecossistema full-stack de mobilidade e serviços pet, arquitetado como três aplicações interligadas sobre uma única API. App do cliente e app do motorista em React Native com Expo e TypeScript, painel web administrativo em Next.js e backend em NestJS com Prisma, publicado no Render. Autenticação e Storage com Supabase e login Google, modelagem relacional, contratos de API entre os três fronts e o backend, e separação de responsabilidades por domínio. Projeto desenvolvido em equipe na Horizon, com atuação full-stack.</td>
+<td>Ecossistema full-stack de mobilidade e serviços pet, arquitetado como três aplicações interligadas sobre uma única API. App do cliente e app do motorista em React Native com Expo e TypeScript, painel web administrativo em Next.js e backend em NestJS com Prisma, publicado no Render. Autenticação e Storage com Supabase e login Google, modelagem relacional, contratos de API entre os três fronts e o backend, e separação de responsabilidades por domínio. Projeto desenvolvido em equipe na Horizon, com atuação full-stack. Conta com rastreamento em tempo real do motorista, visível para cliente e loja durante o trajeto, e roteirização completa para o motorista até o destino, com atualização contínua de geolocalização e sincronização de estado entre as três aplicações.</td>
 </tr>
 </table>
 
