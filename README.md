@@ -81,7 +81,14 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 Plataforma full stack de nutrição, web e aplicativo, construída para acompanhar fases alimentares com experiência simples e dados organizados.
 
 ### Senses
-Produto de saúde com IA voltado ao TEA, desenvolvido em contexto com UNIFG e Prefeitura de Jaboatão. [Ver projeto](https://lp-senses-horizon-v1.vercel.app/)
+<table>
+<tr>
+<td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/senses.webp" width="420" alt="Senses"></td>
+<td>Plataforma de saúde com IA voltada ao TEA, com landing page e aplicativo multiplataforma para criança, responsável e profissional, desenvolvido em parceria com a UNIFG e a Prefeitura de Jaboatão. Atuação majoritária no front-end, com definição de endpoints e contratos de API para o backend, modelagem dos fluxos de integração entre app, landing e serviços, e construção das interfaces e jornadas dos três perfis de usuário.</td>
+</tr>
+</table>
+
+[Ver projeto](https://lp-senses-horizon-v1.vercel.app/)
 
 ### Cosmos
 CRM para saúde com IA em modelo SaaS, pensado para operação clínica, relacionamento e inteligência aplicada. [Ver projeto](https://cosmos-ten-taupe.vercel.app/)
