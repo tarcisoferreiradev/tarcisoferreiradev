@@ -58,6 +58,15 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 
 ---
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/008-figma.webp" width="120" alt="Figma">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/009-supabase.webp" width="120" alt="Supabase">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/010-render.webp" width="120" alt="Render">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/011-blender.webp" width="120" alt="Blender">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/012-kotlin.webp" width="120" alt="Kotlin">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/013-tailwindcss.webp" width="120" alt="TailwindCSS">
+</div>
+
 ## Projetos em destaque
 
 ### Alimentando Fases
