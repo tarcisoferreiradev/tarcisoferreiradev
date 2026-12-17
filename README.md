@@ -77,14 +77,11 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 </tr>
 </table>
 
-### Alimentando Fases
-Plataforma full stack de nutrição, web e aplicativo, construída para acompanhar fases alimentares com experiência simples e dados organizados.
-
 ### Senses
 <table>
 <tr>
-<td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/senses.webp" width="420" alt="Senses"></td>
 <td>Plataforma de saúde com IA voltada ao TEA, com landing page e aplicativo multiplataforma para criança, responsável e profissional, desenvolvido em parceria com a UNIFG e a Prefeitura de Jaboatão. Atuação majoritária no front-end, com definição de endpoints e contratos de API para o backend, modelagem dos fluxos de integração entre app, landing e serviços, e construção das interfaces e jornadas dos três perfis de usuário.</td>
+<td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/senses.webp" width="420" alt="Senses"></td>
 </tr>
 </table>
 
