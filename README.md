@@ -59,7 +59,7 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/letreiro.svg" width="900" alt="Letreiro de medalhas">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/letreiro.svg" width="760" alt="Letreiro de medalhas">
 </div>
 
 ## Projetos em destaque
