@@ -1,0 +1,109 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/001-coruja-react.webp" width="130" alt="Coruja React" title="Coruja React">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/002-tf.webp" width="130" alt="TF" title="TF">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/003-campeao-cientifico.webp" width="130" alt="Campeão Científico" title="Campeão Científico">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/004-typescript.webp" width="130" alt="TypeScript" title="TypeScript">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/007-backend.webp" width="130" alt="Backend" title="Backend">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/exclusivos/006-gestor-projetos.webp" width="130" alt="Gestor de Projetos" title="Gestor de Projetos">
+  <p><a href="https://github.com/tarcisoferreiradev/tarx-badges">Conhecer o Tarx Badges</a></p>
+</div>
+
+<div align="center">
+
+# Tarciso Ferreira
+
+### Gestor de Projetos · Desenvolvedor Full Stack · Designer UI/UX
+
+**Eu construo produtos digitais completos, do design ao deploy.**
+
+React e TypeScript são minhas linguagens principais de trabalho. Uno engenharia, interface e gestão para transformar ideia em produto no ar, com arquitetura limpa, experiência premium e entrega consistente.
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://tarcisoferreiradev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarcisoferreiradev)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tarxdev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarcisoferreira.dev@gmail.com)
+
+📍 Recife, Pernambuco · 🌎 Remoto para o mundo
+
+</div>
+
+---
+
+## Engenharia com padrão de produto
+
+Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes reutilizáveis, tipagem forte, APIs bem desenhadas, autenticação segura, banco de dados modelado e interface que o usuário entende sem manual.
+
+> **"Código bom é o que continua claro quando o produto cresce."**
+
+### Stack principal
+
+<div align="center">
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+**Frontend e mobile:** React, React Native, TypeScript, JavaScript, HTML5, CSS3  
+**Backend e dados:** Node.js, APIs REST, Firebase, Supabase, PostgreSQL  
+**Design e qualidade:** UI/UX, Figma, design systems, testes automatizados e QA  
+**Gestão:** planejamento, priorização, liderança de entrega e visão de produto
+
+---
+
+## Projetos em destaque
+
+### Alimentando Fases
+Plataforma full stack de nutrição, web e aplicativo, construída para acompanhar fases alimentares com experiência simples e dados organizados.
+
+### Senses
+Produto de saúde com IA voltado ao TEA, desenvolvido em contexto com UNIFG e Prefeitura de Jaboatão. [Ver projeto](https://lp-senses-horizon-v1.vercel.app/)
+
+### Cosmos
+CRM para saúde com IA em modelo SaaS, pensado para operação clínica, relacionamento e inteligência aplicada. [Ver projeto](https://cosmos-ten-taupe.vercel.app/)
+
+### Tarx Badges
+Sistema próprio de troféus 3D colecionáveis para perfis do GitHub, com catálogo, regras de exclusividade e GitHub Action. [Ver repositório](https://github.com/tarcisoferreiradev/tarx-badges)
+
+---
+
+## Como eu trabalho
+
+**Produto antes de código.** Entendo o problema, desenho a experiência e só então escolho a arquitetura.
+
+**Interface com intenção.** Cada tela precisa guiar, converter e parecer premium sem ficar pesada.
+
+**Entrega com responsabilidade.** Prazo, comunicação e qualidade fazem parte do mesmo compromisso.
+
+> **"Design atrai. Engenharia sustenta. Gestão entrega."**
+
+---
+
+## Formação e conquistas
+
+🎓 Análise e Desenvolvimento de Sistemas, Estácio  
+🥗 Técnico em Nutrição e Dietética, Senac Recife  
+🏆 Campeão em competição de artigo científico  
+💼 Gestor de Projetos na Horizon
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarcisoferreiradev/output/snake.svg" alt="Snake animation">
+</div>
+
+<div align="center">
+
+### Vamos construir algo grande?
+
+[Portfólio](https://tarcisoferreiradev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tarcisoferreiradev) · [tarx-badges](https://github.com/tarcisoferreiradev/tarx-badges)
+
+</div>
