@@ -93,14 +93,6 @@ Sistema próprio de troféus 3D colecionáveis para perfis do GitHub, com catál
 
 > **"Design atrai. Engenharia sustenta. Gestão entrega."**
 
----
-
-## Formação e conquistas
-
-🎓 Análise e Desenvolvimento de Sistemas, Estácio  
-🥗 Técnico em Nutrição e Dietética, Senac Recife  
-🏆 Campeão em competição de artigo científico  
-💼 Gestor de Projetos na Horizon
 
 ---
 
