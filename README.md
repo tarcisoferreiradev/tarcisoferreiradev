@@ -80,22 +80,18 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 ### Senses
 <table>
 <tr>
-<td>Plataforma de saúde com IA voltada ao TEA, com landing page e aplicativo multiplataforma para criança, responsável e profissional, desenvolvido em parceria com a UNIFG e a Prefeitura de Jaboatão. Atuação majoritária no front-end, com definição de endpoints e contratos de API para o backend, modelagem dos fluxos de integração entre app, landing e serviços, e construção das interfaces e jornadas dos três perfis de usuário.</td>
+<td>Plataforma de saúde com IA voltada ao TEA, com landing page e aplicativo multiplataforma para criança, responsável e profissional, desenvolvido em parceria com a UNIFG e a Prefeitura de Jaboatão. Atuação majoritária no front-end, com definição de endpoints e contratos de API para o backend, modelagem dos fluxos de integração entre app, landing e serviços, e construção das interfaces e jornadas dos três perfis de usuário. <a href="https://lp-senses-horizon-v1.vercel.app/">Ver projeto</a></td>
 <td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/senses.webp" width="420" alt="Senses"></td>
 </tr>
 </table>
-
-[Ver projeto](https://lp-senses-horizon-v1.vercel.app/)
 
 ### Aurum
 <table>
 <tr>
 <td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/aurum.webp" width="420" alt="Aurum"></td>
-<td>Experiência web imersiva de Natal, criada para transformar uma campanha sazonal em narrativa visual interativa, com animações, composição editorial e microinterações pensadas para encantar sem perder performance. Interface responsiva, hierarquia visual forte e foco em conversão, unindo design UI/UX, motion e desenvolvimento front-end em uma entrega completa, do conceito à publicação.</td>
+<td>Experiência web imersiva de Natal, criada para transformar uma campanha sazonal em narrativa visual interativa, com animações, composição editorial e microinterações pensadas para encantar sem perder performance. Interface responsiva, hierarquia visual forte e foco em conversão, unindo design UI/UX, motion e desenvolvimento front-end em uma entrega completa, do conceito à publicação. <a href="https://aurum-dun.vercel.app/">Ver projeto</a></td>
 </tr>
 </table>
-
-[Ver projeto](https://aurum-dun.vercel.app/)
 
 ### Cosmos
 CRM para saúde com IA em modelo SaaS, pensado para operação clínica, relacionamento e inteligência aplicada. [Ver projeto](https://cosmos-ten-taupe.vercel.app/)
