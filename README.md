@@ -105,35 +105,18 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 
 ## Como eu trabalho
 
-**`01` · Produto antes de código**
+| `01` · Produto antes de código | `02` · Interface com intenção | `03` · Entrega com responsabilidade |
+| :--- | :--- | :--- |
+| Entendo o problema, desenho a experiência e só então escolho a arquitetura. | Cada tela precisa guiar, converter e parecer premium sem ficar pesada. | Prazo, comunicação e qualidade fazem parte do mesmo compromisso. |
 
-Entendo o problema, desenho a experiência e só então escolho a arquitetura.
+<div align="center">
 
----
+### Design atrai. Engenharia sustenta. Gestão entrega.
 
-**`02` · Interface com intenção**
-
-Cada tela precisa guiar, converter e parecer premium sem ficar pesada.
-
----
-
-**`03` · Entrega com responsabilidade**
-
-Prazo, comunicação e qualidade fazem parte do mesmo compromisso.
-
-> ### "Design atrai. Engenharia sustenta. Gestão entrega."
-
+</div>
 
 ---
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/output/pacman-contribution-graph-dark.svg" alt="Pac-Man animation" width="100%" height="220">
-</div>
-
-<div align="center">
-
-### Vamos construir algo grande?
-
-[Portfólio](https://tarcisoferreiradev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tarcisoferreiradev) · [tarx-badges](https://github.com/tarcisoferreiradev/tarx-badges)
-
 </div>
