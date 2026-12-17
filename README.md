@@ -105,13 +105,23 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 
 ## Como eu trabalho
 
-<h3>Produto</h3> <table> <tr> <td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/como-produto.webp" width="420" alt="Produto"></td> <td valign="top"><strong>Produto antes de código.</strong> Entendo o problema, desenho a experiência e só então escolho a arquitetura.</td> </tr> </table>
+**`01` · Produto antes de código**
 
-<h3>Interface</h3> <table> <tr> <td valign="top"><strong>Interface com intenção.</strong> Cada tela precisa guiar, converter e parecer premium sem ficar pesada.</td> <td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/como-interface.webp" width="420" alt="Interface"></td> </tr> </table>
+Entendo o problema, desenho a experiência e só então escolho a arquitetura.
 
-<h3>Entrega</h3> <table> <tr> <td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/como-entrega.webp" width="420" alt="Entrega"></td> <td valign="top"><strong>Entrega com responsabilidade.</strong> Prazo, comunicação e qualidade fazem parte do mesmo compromisso.</td> </tr> </table>
+---
 
-> **"Design atrai. Engenharia sustenta. Gestão entrega."**
+**`02` · Interface com intenção**
+
+Cada tela precisa guiar, converter e parecer premium sem ficar pesada.
+
+---
+
+**`03` · Entrega com responsabilidade**
+
+Prazo, comunicação e qualidade fazem parte do mesmo compromisso.
+
+> ### "Design atrai. Engenharia sustenta. Gestão entrega."
 
 
 ---
