@@ -127,7 +127,7 @@ Prazo, comunicação e qualidade fazem parte do mesmo compromisso.
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/output/pacman-contribution-graph-dark.svg" alt="Pac-Man animation">
+  <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/output/pacman-contribution-graph-dark.svg" alt="Pac-Man animation" width="100%" height="220">
 </div>
 
 <div align="center">
