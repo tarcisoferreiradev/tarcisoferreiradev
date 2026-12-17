@@ -118,5 +118,19 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 ---
 
 <div align="center">
+
+## ⚔️ Batalha de Commits
+
+<a href="https://github.com/ForgeCodeLabs/batalha-de-commits/issues/new?template=desafio.yml">
+  <img src="https://raw.githubusercontent.com/ForgeCodeLabs/batalha-de-commits/main/assets/batalha.svg" alt="Batalha de Commits" width="100%">
+</a>
+
+[![Desafiar com meu GitHub](https://img.shields.io/badge/⚔️_Desafiar_com_meu_GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ForgeCodeLabs/batalha-de-commits/issues/new?template=desafio.yml)
+
+</div>
+
+---
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/output/pacman-contribution-graph-dark.svg" alt="Pac-Man animation" width="100%" height="220">
 </div>
