@@ -70,7 +70,12 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 ## Projetos em destaque
 
 ### PetGo
-Ecossistema full-stack de mobilidade e serviços pet, arquitetado como três aplicações interligadas sobre uma única API. App do cliente e app do motorista em React Native com Expo e TypeScript, painel web administrativo em Next.js e backend em NestJS com Prisma, publicado no Render. Autenticação e Storage com Supabase e login Google, modelagem relacional, contratos de API entre os três fronts e o backend, e separação de responsabilidades por domínio. Projeto desenvolvido em equipe na Horizon, com atuação full-stack.
+<table>
+<tr>
+<td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/petgo.webp" width="420" alt="PetGo"></td>
+<td>Ecossistema full-stack de mobilidade e serviços pet, arquitetado como três aplicações interligadas sobre uma única API. App do cliente e app do motorista em React Native com Expo e TypeScript, painel web administrativo em Next.js e backend em NestJS com Prisma, publicado no Render. Autenticação e Storage com Supabase e login Google, modelagem relacional, contratos de API entre os três fronts e o backend, e separação de responsabilidades por domínio. Projeto desenvolvido em equipe na Horizon, com atuação full-stack.</td>
+</tr>
+</table>
 
 ### Alimentando Fases
 Plataforma full stack de nutrição, web e aplicativo, construída para acompanhar fases alimentares com experiência simples e dados organizados.
