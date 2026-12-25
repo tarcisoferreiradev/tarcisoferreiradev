@@ -97,7 +97,7 @@ Não entrego apenas telas. Entrego sistemas pensados para crescer: componentes r
 <table>
 <tr>
 <td>Plataforma web de CRM inteligente e colaborativo que une gestão de relacionamento com clientes, automação de processos e análise com IA, com dashboard de contas, indicadores e visão consolidada da operação. <a href="https://cosmos-ten-taupe.vercel.app/">Ver projeto</a></td>
-<td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/cosmos.webp" width="420" alt="Cosmos"></td>
+<td width="420"><img src="https://raw.githubusercontent.com/tarcisoferreiradev/tarx-badges/main/projetos/cosmos-v2.webp" width="420" alt="Cosmos"></td>
 </tr>
 </table>
 
